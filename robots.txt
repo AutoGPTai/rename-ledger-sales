@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://autogptai.github.io/rename-ledger-sales/sitemap.xml
